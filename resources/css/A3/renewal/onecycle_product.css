@@ -2,7 +2,7 @@
    One Cycle Dev. Framework · 플랫폼 상세 화면 공통 확장 (ISMA3SC003M6 ~ M10)
    - b.css 뒤에 불러온다. b.css 의 변수(--red, --n900 …)와 공통 부품(.hero .sec .intro .svc .rf .stats .cta …)을 그대로 쓴다.
    - 이 파일의 선택자는 모두 .pd- 로 시작하므로 다른 화면에 영향을 주지 않는다.
-   - 다섯 화면(LLMOps · SSC · Proof-Skills · ARGUS · MYELIN)이 같은 파일을 쓴다.
+   - 다섯 화면(LLMOps · SSC · Proof-Skills · PELTA.dome · MYELIN)이 같은 파일을 쓴다.
    ========================================================= */
 
 /* 서브 메뉴로 이동했을 때 제목이 화면 위에 붙지 않게 */

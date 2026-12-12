@@ -19,7 +19,7 @@ DESC = "테스트로 잡히지 않는 동시성·상태 결함을 모델 검사�
 HUB = "/a3sc/ISMA3SC003M5.do"  # One Cycle Dev. Framework 화면
 PAGE_CSS = "/resources/css/A3/renewal/onecycle_product.css"
 # 운영 주소 → 검토용 공개 주소(GitHub Pages). index.html 을 만들 때만 쓴다.
-ROUTES = {'/a3sc/ISMA3SC003M6.do': 'https://wdlab1958.github.io/WDLAB-LLMOps-Webpage/', '/a3sc/ISMA3SC003M7.do': 'https://wdlab1958.github.io/SSC-Platform-Webpage/', '/a3sc/ISMA3SC003M8.do': 'https://wdlab1958.github.io/webpage_proof_skills/', '/a3sc/ISMA3SC003M9.do': 'https://wdlab1958.github.io/ARGUS-Webpage/', '/a3sc/ISMA3SC003M10.do': 'https://wdlab1958.github.io/webpage_myelin/', '/a3sc/ISMA3SC003M5.do': 'https://wdlab1958.github.io/a3sc/'}
+ROUTES = {'/a3sc/ISMA3SC003M6.do': 'https://wdlab1958.github.io/WDLAB-LLMOps-Webpage/', '/a3sc/ISMA3SC003M7.do': 'https://wdlab1958.github.io/SSC-Platform-Webpage/', '/a3sc/ISMA3SC003M8.do': 'https://wdlab1958.github.io/webpage_proof_skills/', '/a3sc/ISMA3SC003M9.do': 'https://wdlab1958.github.io/PELTA.dome-Webpage/', '/a3sc/ISMA3SC003M10.do': 'https://wdlab1958.github.io/webpage_myelin/', '/a3sc/ISMA3SC003M5.do': 'https://wdlab1958.github.io/a3sc/'}
 
 
 def source() -> str:
